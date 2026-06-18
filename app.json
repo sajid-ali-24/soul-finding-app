@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "soul-finding-app",
-    "slug": "soul-finding-app",
+    "name": "Soul Finding",
+    "slug": "soul-finding",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -25,10 +25,17 @@
     },
     "plugins": [
       "expo-router",
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Soul Finding to access your photos for profile and story uploads."
+        }
+      ],
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
+          "backgroundColor": "#fdfbfb",
           "android": {
             "image": "./assets/images/splash-icon.png",
             "imageWidth": 76
